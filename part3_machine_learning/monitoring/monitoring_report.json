@@ -1,0 +1,26 @@
+[
+  {
+    "batch_name": "Production_Batch_01_Normal",
+    "status": "PASS / Normal",
+    "baseline_mae": 298.7,
+    "batch_mae": 201.1,
+    "mae_ratio": 0.673,
+    "temp_shift_sigma": 0.527,
+    "severe_weather_rate_diff": 0.075,
+    "alert_reasons": []
+  },
+  {
+    "batch_name": "Production_Batch_02_WinterDrift",
+    "status": "ALERT / Requires investigation",
+    "baseline_mae": 298.7,
+    "batch_mae": 666.89,
+    "mae_ratio": 2.233,
+    "temp_shift_sigma": 1.316,
+    "severe_weather_rate_diff": 0.667,
+    "alert_reasons": [
+      "Prediction MAE degraded by 123.3% (666.9 vs baseline 298.7)",
+      "Temperature distribution shifted by 1.32 SD",
+      "Severe weather share shifted by 66.7 percentage points"
+    ]
+  }
+]

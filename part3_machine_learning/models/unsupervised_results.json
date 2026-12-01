@@ -1,0 +1,107 @@
+{
+  "kmeans_clusters": {
+    "0": {
+      "count": 13694,
+      "avg_volume": 2569.6,
+      "avg_hour": 11.36,
+      "weekend_pct": 100.0,
+      "severe_weather_pct": 32.86,
+      "avg_temp_c": 8.12,
+      "high_risk_pct": 10.78
+    },
+    "1": {
+      "count": 13264,
+      "avg_volume": 1248.85,
+      "avg_hour": 8.94,
+      "weekend_pct": 0.0,
+      "severe_weather_pct": 39.14,
+      "avg_temp_c": 5.79,
+      "high_risk_pct": 0.26
+    },
+    "2": {
+      "count": 10581,
+      "avg_volume": 5118.09,
+      "avg_hour": 9.24,
+      "weekend_pct": 0.0,
+      "severe_weather_pct": 41.61,
+      "avg_temp_c": 5.58,
+      "high_risk_pct": 43.91
+    },
+    "3": {
+      "count": 10648,
+      "avg_volume": 4805.01,
+      "avg_hour": 16.65,
+      "weekend_pct": 0.06,
+      "severe_weather_pct": 22.07,
+      "avg_temp_c": 13.51,
+      "high_risk_pct": 20.62
+    }
+  },
+  "top_rules_overall": [
+    {
+      "antecedents": "Time=Night(00-05) AND Day=Weekend",
+      "consequent": "Congestion=Low",
+      "support": 0.0644,
+      "confidence": 0.8861,
+      "lift": 3.5443
+    },
+    {
+      "antecedents": "Time=Night(00-05) AND Weather=Clouds",
+      "consequent": "Congestion=Low",
+      "support": 0.0492,
+      "confidence": 0.8526,
+      "lift": 3.4104
+    },
+    {
+      "antecedents": "Time=Night(00-05) AND Weather=Clear",
+      "consequent": "Congestion=Low",
+      "support": 0.0696,
+      "confidence": 0.8512,
+      "lift": 3.4049
+    },
+    {
+      "antecedents": "Time=Night(00-05)",
+      "consequent": "Congestion=Low",
+      "support": 0.2163,
+      "confidence": 0.8488,
+      "lift": 3.3951
+    },
+    {
+      "antecedents": "Time=Night(00-05) AND Day=Weekday AND Weather=Clear",
+      "consequent": "Congestion=Low",
+      "support": 0.0476,
+      "confidence": 0.8459,
+      "lift": 3.3834
+    },
+    {
+      "antecedents": "Time=Night(00-05) AND Weather=Adverse",
+      "consequent": "Congestion=Low",
+      "support": 0.0975,
+      "confidence": 0.8451,
+      "lift": 3.3805
+    }
+  ],
+  "top_severe_rules": [
+    {
+      "antecedents": "Time=MorningRush(06-09) AND Day=Weekday",
+      "consequent": "Congestion=Severe",
+      "support": 0.1003,
+      "confidence": 0.8217,
+      "lift": 3.2894
+    },
+    {
+      "antecedents": "Time=MorningRush(06-09) AND Day=Weekday AND Weather=Adverse",
+      "consequent": "Congestion=Severe",
+      "support": 0.0487,
+      "confidence": 0.8092,
+      "lift": 3.2393
+    },
+    {
+      "antecedents": "Time=AfternoonRush(15-18) AND Day=Weekday AND Weather=Clouds",
+      "consequent": "Congestion=Severe",
+      "support": 0.0362,
+      "confidence": 0.7467,
+      "lift": 2.9891
+    }
+  ]
+}

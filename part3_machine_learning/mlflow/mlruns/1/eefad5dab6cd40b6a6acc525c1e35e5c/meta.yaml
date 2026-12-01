@@ -1,0 +1,13 @@
+artifact_uri: file:///home/bard/capstone_part3/mlflow/mlruns/1/eefad5dab6cd40b6a6acc525c1e35e5c/artifacts
+end_time: 1796046352781
+entry_point_name: ''
+experiment_id: '1'
+lifecycle_stage: active
+run_id: eefad5dab6cd40b6a6acc525c1e35e5c
+run_name: v1.0-logistic-risk-classifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796046352281
+status: 3
+user_id: smart_city_team

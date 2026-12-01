@@ -1,0 +1,18 @@
+{
+  "lstm": {
+    "sequence_length": 24,
+    "epochs": 8,
+    "mae": 335.21,
+    "r2": 0.9189
+  },
+  "shap_top_features": {
+    "hour_cos": 1383.51,
+    "hour": 711.27,
+    "hour_sin": 234.68,
+    "day_of_week": 216.24,
+    "dow_sin": 197.86,
+    "temp_scaled": 178.72,
+    "is_weekend": 171.53,
+    "dow_cos": 69.73
+  }
+}

@@ -1,0 +1,13 @@
+artifact_uri: file:///home/bard/capstone_part3/mlflow/mlruns/1/f238f3d912704c82946af9cc43ebbf0e/artifacts
+end_time: 1796046352781
+entry_point_name: ''
+experiment_id: '1'
+lifecycle_stage: active
+run_id: f238f3d912704c82946af9cc43ebbf0e
+run_name: v3.0-pytorch-lstm-forecaster
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796046352281
+status: 3
+user_id: smart_city_team

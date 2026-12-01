@@ -1,0 +1,70 @@
+{
+  "regression": {
+    "LinearRegression": {
+      "mae": 823.93,
+      "r2": 0.7157
+    },
+    "RandomForestRegressor": {
+      "mae": 298.7,
+      "r2": 0.9263
+    }
+  },
+  "classification": {
+    "LogisticRegression": {
+      "accuracy": 0.9493,
+      "precision": 0.8557,
+      "recall": 0.8805,
+      "f1_score": 0.8679,
+      "roc_auc": 0.9815
+    },
+    "RandomForestClassifier": {
+      "accuracy": 0.9742,
+      "precision": 0.9156,
+      "recall": 0.9512,
+      "f1_score": 0.9331,
+      "roc_auc": 0.9932
+    }
+  },
+  "weather_error_audit": {
+    "Clear": {
+      "count": 2830,
+      "mae": 263.57
+    },
+    "Clouds": {
+      "count": 2483,
+      "mae": 256.44
+    },
+    "Drizzle": {
+      "count": 339,
+      "mae": 212.97
+    },
+    "Fog": {
+      "count": 219,
+      "mae": 527.94
+    },
+    "Haze": {
+      "count": 367,
+      "mae": 416.55
+    },
+    "Mist": {
+      "count": 1338,
+      "mae": 307.89
+    },
+    "Rain": {
+      "count": 1032,
+      "mae": 265.39
+    },
+    "Smoke": {
+      "count": 2,
+      "mae": 723.56
+    },
+    "Snow": {
+      "count": 759,
+      "mae": 509.54
+    },
+    "Thunderstorm": {
+      "count": 269,
+      "mae": 302.99
+    }
+  }
+}

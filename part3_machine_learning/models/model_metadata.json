@@ -1,0 +1,37 @@
+{
+  "feature_cols": [
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_holiday",
+    "temp_scaled",
+    "clouds_norm",
+    "rain_1h",
+    "snow_1h",
+    "weather_main_code",
+    "is_severe_weather",
+    "is_low_visibility"
+  ],
+  "temp_mean": 281.2603285118393,
+  "temp_std": 12.710321927075105,
+  "q1": 1192.5,
+  "q2": 3379.0,
+  "q3": 4933.0,
+  "weather_map": {
+    "Clouds": 1,
+    "Clear": 0,
+    "Rain": 6,
+    "Drizzle": 2,
+    "Mist": 5,
+    "Haze": 4,
+    "Fog": 3,
+    "Thunderstorm": 10,
+    "Snow": 8,
+    "Squall": 9,
+    "Smoke": 7
+  }
+}
